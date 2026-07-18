@@ -48,48 +48,6 @@ The portal features a sleek, glassmorphic **Black and Crimson-Red Obsidian theme
 
 ---
 
-## 📁 Project Structure
-
-```text
-AIVIQONE/
-├── backend/
-│   ├── prisma/
-│   │   └── schema.prisma        # Database model mapping (User)
-│   ├── src/
-│   │   ├── config/
-│   │   │   └── prisma.js        # Prisma client initialization instance
-│   │   ├── controllers/
-│   │   │   └── auth.controller.js # Login, Registration, & Profile controllers
-│   │   ├── middleware/
-│   │   │   └── auth.middleware.js # JWT verification gatekeeper
-│   │   ├── routes/
-│   │   │   └── auth.routes.js   # Express routes mapping
-│   │   ├── utils/
-│   │   │   └── generateToken.js # JWT signing helper
-│   │   ├── app.js               # Express application settings
-│   │   └── server.js            # Node listener entry point
-│   ├── .env                     # Database URL & secret key
-│   └── package.json
-│
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   │   └── ProtectedRoute.jsx # Route-guard wrapper component
-│   │   ├── pages/
-│   │   │   ├── Login.jsx        # Glassmorphic Login card
-│   │   │   ├── Register.jsx     # Glassmorphic Registration form
-│   │   │   └── Dashboard.jsx    # Interactive User profile metrics
-│   │   ├── services/
-│   │   │   └── api.js           # Axios request routing instance
-│   │   ├── App.jsx              # Routing configurations
-│   │   ├── index.css            # Dark Obsidian & Crimson design system stylesheet
-│   │   └── main.jsx             # React client entry point
-│   ├── index.html               # Main HTML setup & Outfit typography load
-│   └── package.json
-└── README.md
-```
-
----
 
 ## 🛠️ Getting Started
 
